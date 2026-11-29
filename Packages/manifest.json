@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "com.spacetime.effect": "file:../spacetime_unity_packages/com.spacetime.effect",
     "com.unity.ai.navigation": "1.1.5",
     "com.unity.collab-proxy": "2.3.1",
     "com.unity.ide.rider": "3.0.28",

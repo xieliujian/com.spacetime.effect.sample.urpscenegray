@@ -1,3 +1,4 @@
-[submodule "Packages/com.spacetime.effect"]
-	path = Packages/com.spacetime.effect
-	url = git@github.com:xieliujian/com.spacetime.effect.git
+[submodule "spacetime_unity_packages"]
+	path = spacetime_unity_packages
+	url = https://github.com/xieliujian/spacetime_unity_packages.git
+	branch = main

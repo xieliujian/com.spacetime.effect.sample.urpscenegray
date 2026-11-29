@@ -1,9 +1,9 @@
 {
   "dependencies": {
     "com.spacetime.effect": {
-      "version": "file:com.spacetime.effect",
+      "version": "file:../spacetime_unity_packages/com.spacetime.effect",
       "depth": 0,
-      "source": "embedded",
+      "source": "local",
       "dependencies": {}
     },
     "com.unity.ai.navigation": {
